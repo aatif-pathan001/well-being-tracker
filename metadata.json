@@ -1,0 +1,6 @@
+{
+  "name": "Student Well-being Tracker & AI Companion",
+  "description": "An AI-powered companion designed for students preparing for competitive exams. Tracks daily mood, study hours with fullscreen focus mode, sleeping schedules, and daily journals. Features an always-available empathetic AI companion that analyzes wellness logs to discover personalized coping strategies and stress patterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
